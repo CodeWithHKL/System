@@ -157,5 +157,5 @@ function readCov() {
   }
   await browser.close();
   fs.writeFileSync(path.join(OUT, 'results.json'), JSON.stringify(results, null, 1));
-  fs.writeFileSync(path.join(OUT, 'cov.json'), JSON.stringify(covBy));
+  fs.writeFileSync(path.join(OUT, 'cov.json'), JSON.stringify(covBy, null, 2));
 })();
